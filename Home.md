@@ -1,3 +1,3 @@
 # Studieteknik
-### Målpind : 
+### Målpind : [Se Målpind]()
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
