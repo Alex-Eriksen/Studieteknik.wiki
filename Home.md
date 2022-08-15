@@ -7,3 +7,4 @@
 * [Images](https://user-images.githubusercontent.com/31203252/184595311-693d199f-0783-4b65-a36e-4c608ebc2323.png)
 * [Blockquotes](https://user-images.githubusercontent.com/31203252/184595703-6f3f893c-b0c9-41c0-ae2a-761858a20081.png)
 * [Lists](https://user-images.githubusercontent.com/31203252/184596459-0df61753-0f2b-4755-bd62-25499a2164c3.png)
+* [Paragraphs](https://user-images.githubusercontent.com/31203252/184596750-e9db7be1-6674-4d03-9e8e-232014790f27.png)
