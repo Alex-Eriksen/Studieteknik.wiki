@@ -1,5 +1,6 @@
 # Studieteknik
 ### Målpind : [Se Målpind](https://github.com/Alex-Eriksen/Studieteknik/wiki/M%C3%A5lpinde)
+
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
   <details><summary>Bold & Italics</summary>
   <img src="https://user-images.githubusercontent.com/31203252/184594155-61cf80e3-6bf3-4d09-9f0f-8a70060f0335.png">
@@ -25,6 +26,7 @@
   <details><summary>Completion</summary>
   <img src="https://user-images.githubusercontent.com/31203252/184596811-d9826189-5bc4-4cc7-90ab-d194ef51a446.png">
   </details>
+
 
 ### Softwareudviklingsmodel
 * [Scenario 1](https://github.com/Alex-Eriksen/Studieteknik/wiki/Scenario-1)
