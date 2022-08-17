@@ -27,5 +27,13 @@
   </details>
 
 ### Softwareudviklingsmodel
+* Scenario 1:
+Hvis det er mig selv som arbejder på projektet ville jeg bruge vandfaldsmetoden, da mine personlige projekter sjældent ændre sig, så det ville være nemmere at planlægge hele projktet og så bare følge den ad.
+
+* Scenario 2:
+Agile er den eneste måde at lave spil på nu til dags, for at kunne teste spillet hen af vejs og for at kunne håndtere eventuelle problemmer (alt efter spil genre) så bliver man nød til at være meget fleksibel. Hvis vi tager et spil som har løbende opdateringer til sig, så ville agile igen være den eneste metode som ville være brugbar. Man kan dog godt have et mix af begge i starten, men det bliver hurtigt irrelevant når spillet bliver større.
+
+* Scenario 3:
+Jeg ville starte med at bruge vandfaldsmetoden for at få noget basis ned, derefter kan man skifte til at bruge agile for at kunne fleksibelt håndtere eventuelle problemmer eller nye features.
 
 [Kanban Board](https://github.com/users/Alex-Eriksen/projects/1/views/1)
